@@ -55,9 +55,11 @@ def update_next(next, prev, page):
                 "backgroundColor": "rgb(255, 0, 0)",
             },
         ],
-        load_image(appConfigure.files(selected)["path"])
-        if appConfigure.files()
-        else "",
+        (
+            load_image(appConfigure.files(selected)["path"])
+            if appConfigure.files()
+            else ""
+        ),
         appConfigure.loadRecord("valid"),
         appConfigure.loadRecord("class"),
         appConfigure.loadRecord("ad"),

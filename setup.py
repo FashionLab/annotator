@@ -32,15 +32,12 @@ with open(pjoin(here, "README.md"), encoding="utf-8") as f:
     long_description = f.read().replace("\r\n", "\n")
 
 requires = [
-    "dash>=1.9.0",
-    "dash_core_components>=1.8.0",
-    "dash_html_components>=1.0.2",
-    "dash_table>=4.6.0",
+    "dash>=2.15.0,<3",
     "pandas>=1.0",
 ]
 
 requires_dev = requires + [
-    "black>=20.",
+    "black>=20",
     "bump2version>=1.0.0",
     "flake8>=3.7.8",
     "flake8-black>=0.2.1",

@@ -1,7 +1,6 @@
 from copy import deepcopy
-from dash import no_update
+from dash import html, no_update
 from dash.dependencies import Input, Output, State
-import dash_html_components as html
 from ..layout import (
     ConfigLayout,
     # MainLayout,
